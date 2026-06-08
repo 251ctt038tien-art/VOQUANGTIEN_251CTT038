@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearmHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo">🎓️LearnHub</div>
+        <h2>Website Quản Lý Học Tập</h2>
+    </header>
+    <div class="container">
+        <aside class="sidebar">
+            <ul>
+                <li class="Dashboard">🏠️Dashboard</li>
+                <li class="monhoc">📙Môn học</li>
+                <li class="baitap">📖Bài tập</li>
+                <li class="kqhoctap">📊Kết quả học tập</li>
+                <li class="taikhoan">🧑Tài khoản</li>
+            </ul>
+        </aside>
+        <main class="main">
+            <h2>Danh sách môn học</h2>
+            <div class="khoahocdachon">
+                <h3>MÔN HỌC ĐANG CHỌN</h3>
+                <p id="thongkehoctap">Thống kê học tập</p>
+            </div>
+            <div class="stats">
+                <div class="box">
+                    <h3>6</h3>
+                    <p>Số môn học</p>
+                </div>
+                <div class="box">
+                    <h3>24</h3>
+                    <p>Số bài tập</p>
+                </div>
+                <div class="box">
+                    <h3>8.2</h3>
+                    <p>Điểm TB</p>
+                </div>
+                <div class="box">
+                    <h3>18</h3>
+                    <p>Tín chỉ tích lũy</p>
+                </div>
+            </div>
+        </main>
+        <div class="subject-grid">
+            <div class="card">
+                <h3>HTML/CSS</h3>
+                <p>90%</p>
+                <button onclick="hienThiMonHoc('HTML/CSS','90%')">Xem</button>
+            </div>
+
+            <div class="card">
+                <h3>JavaScript</h3>
+                <p>80%</p>
+                <button onclick="hienThiMonHoc('JavaScript','80%')">Xem</button>
+            </div>
+
+            <div class="card">
+                <h3>PHP</h3>
+                <p>75%</p>
+                <button onclick="hienThiMonHoc('PHP','75%')">Xem</button>
+            </div>
+        </div>
+    </div>
+    <footer>
+        MSSV: 251ctt038 |Họ tên: vÕ QUANG TIẾN |Ngày thi: 08/06/2026
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

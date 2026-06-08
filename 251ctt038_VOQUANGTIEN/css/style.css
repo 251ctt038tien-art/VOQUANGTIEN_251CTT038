@@ -1,0 +1,40 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+header {
+    background: rgb(81, 81, 99);
+    color: white;
+    padding: 15px;
+}
+
+.container {
+    display: flex;
+}
+
+.sidebar {
+    width: 300;
+    background: #222;
+    color: white;
+    min-height: 100vh;
+}
+
+.sidebar li {
+    padding: 15px;
+    list-style: none;
+}
+
+.main {
+    padding: 20px;
+    flex: 1;
+}
+.card {
+    padding: 10px;
+    background: #f2f2f2;
+    text-align: center;
+}
+
+button {
+    padding: 5px 10px;
+}
